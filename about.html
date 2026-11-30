@@ -23,18 +23,16 @@
   <meta property="og:image" content="https://www.invisionhairdesign.com/Assets/invision-social-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.invisionhairdesign.com/Assets/invision-social-share.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=13">
-  <link rel="stylesheet" href="about.css?v=15">
+  <link rel="preload" as="image" type="image/avif" media="(max-width: 760px)" href="Assets/hero-red-salon-800.avif" imagesrcset="Assets/hero-red-salon-800.avif 800w, Assets/hero-red-salon-1254.avif 1254w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=17">
+  <link rel="stylesheet" href="about.css?v=16">
   <script src="main.js" defer></script>
 </head>
 <body class="about-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="header-inner container">
-      <a class="brand" href="https://www.invisionhairdesign.com/" aria-label="In Vision Hair Design, home"><img class="brand-logo" src="Assets/logo-transparent.png" alt="In Vision Hair Design" width="1364" height="1153"></a>
+      <a class="brand" href="https://www.invisionhairdesign.com/" aria-label="In Vision Hair Design, home"><img class="brand-logo" src="Assets/logo-transparent-400.webp" srcset="Assets/logo-transparent-280.webp 280w, Assets/logo-transparent-400.webp 400w, Assets/logo-transparent-640.webp 640w" sizes="(max-width: 760px) 140px, 190px" alt="In Vision Hair Design" width="1364" height="1153"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="https://www.invisionhairdesign.com/">Home</a>
@@ -64,8 +62,8 @@
         <a class="button about-team-link" href="https://www.invisionhairdesign.com/team">Meet our team</a>
         <a class="button about-mobile-book" href="https://www.joinblvd.com/b/invisionhairdesign/widget#/visit-type">Book Now</a>
       </div>
-      <img class="about-hero-photo" src="Assets/hero-red-salon.png" alt="Illustrative image of a person with dimensional red hair seated in a salon" width="1254" height="1254" fetchpriority="high">
-      <img class="about-hero-floral" src="Assets/in-vision-soft-floral-edge.png" alt="" aria-hidden="true" width="1024" height="1536" fetchpriority="high">
+      <picture class="about-hero-photo"><source media="(max-width: 760px)" type="image/avif" srcset="Assets/hero-red-salon-800.avif 800w, Assets/hero-red-salon-1254.avif 1254w" sizes="100vw"><img src="Assets/hero-red-salon.webp" alt="Illustrative image of a person with dimensional red hair seated in a salon" width="1254" height="1254" fetchpriority="high"></picture>
+      <img class="about-hero-floral" src="Assets/in-vision-soft-floral-edge-512.webp" srcset="Assets/in-vision-soft-floral-edge-512.webp 512w, Assets/in-vision-soft-floral-edge-1024.webp 1024w" sizes="(max-width: 760px) 280px, 440px" alt="" aria-hidden="true" width="1024" height="1536" fetchpriority="low">
     </section>
 
     <section class="about-intro" aria-labelledby="about-intro-title">
@@ -83,17 +81,17 @@
       </div>
       <div class="about-perspective-grid">
         <article>
-          <img src="Assets/icon-color.png" alt="" width="180" height="180" loading="lazy">
+          <img src="Assets/icon-color.png" alt="" width="180" height="180" loading="lazy" decoding="async">
           <h3>Color with intention</h3>
           <p>A root touch-up can keep a favorite shade fresh. Custom color and highlights can add dimension or mark a change. We talk through your goals and upkeep before choosing the approach.</p>
         </article>
         <article>
-          <img src="Assets/icon-cut.png" alt="" width="180" height="180" loading="lazy">
+          <img src="Assets/icon-cut.png" alt="" width="180" height="180" loading="lazy" decoding="async">
           <h3>A cut that fits your life</h3>
           <p>Women’s and men’s haircuts are designed for your texture, style, and routine. Blowouts and styling help you enjoy the finished look, while perms offer another way to change its shape.</p>
         </article>
         <article>
-          <img src="Assets/icon-possibilities.png" alt="" width="180" height="180" loading="lazy">
+          <img src="Assets/icon-possibilities.png" alt="" width="180" height="180" loading="lazy" decoding="async">
           <h3>More possibilities, with care</h3>
           <p>Hair extensions can add length or fullness. Treatments and professional products support the health and feel of your hair as we work toward the result you want.</p>
         </article>
@@ -102,7 +100,7 @@
     </section>
 
     <section class="about-photo-story" aria-labelledby="about-photo-story-title">
-      <img src="Assets/portrait-in-salon.jpg" alt="Illustrative portrait of a woman with chestnut hair seated in a salon" width="1122" height="1402" loading="lazy">
+      <img src="Assets/portrait-in-salon.jpg" alt="Illustrative portrait of a woman with chestnut hair seated in a salon" width="1122" height="1402" loading="lazy" decoding="async">
       <div class="about-photo-story-copy">
         <p class="eyebrow">For every client</p>
         <h2 id="about-photo-story-title">A look that feels like yours.</h2>
@@ -117,9 +115,9 @@
       <h2 id="about-haircare-title">Healthy hair is part of the vision.</h2>
       <p class="about-haircare-lead">We use professional products to tailor color, treatments, and styling while considering the strength, shine, and condition of your hair.</p>
       <div class="about-product-grid">
-        <figure><img src="Assets/pureology-labeled.png" alt="Illustrative arrangement of Pureology haircare products" width="1448" height="1086" loading="lazy"><figcaption>Care for colored hair</figcaption></figure>
-        <figure><img src="Assets/olaplex-labeled.png" alt="Illustrative arrangement of Olaplex treatment products" width="1448" height="1086" loading="lazy"><figcaption>Thoughtful treatments</figcaption></figure>
-        <figure><img src="Assets/kenra-labeled.png" alt="Illustrative arrangement of Kenra styling products" width="1448" height="1086" loading="lazy"><figcaption>Finishing &amp; styling</figcaption></figure>
+        <figure><img src="Assets/pureology-labeled.webp" alt="Illustrative arrangement of Pureology haircare products" width="900" height="675" loading="lazy" decoding="async"><figcaption>Care for colored hair</figcaption></figure>
+        <figure><img src="Assets/olaplex-labeled.webp" alt="Illustrative arrangement of Olaplex treatment products" width="900" height="675" loading="lazy" decoding="async"><figcaption>Thoughtful treatments</figcaption></figure>
+        <figure><img src="Assets/kenra-labeled.webp" alt="Illustrative arrangement of Kenra styling products" width="900" height="675" loading="lazy" decoding="async"><figcaption>Finishing &amp; styling</figcaption></figure>
       </div>
       <p class="about-brands">Also using L’Oréal Professionnel, Redken, and Amika.</p>
     </section>
@@ -134,7 +132,7 @@
         <address>4125 Race Track Rd, Suite 110 · St. Johns, FL 32259</address>
         <a class="button" href="https://www.joinblvd.com/b/invisionhairdesign/widget#/visit-type">Book an appointment</a>
       </div>
-      <img class="about-visit-floral" src="Assets/in-vision-soft-floral-edge.png" alt="" aria-hidden="true" width="1024" height="1536" loading="lazy">
+      <img class="about-visit-floral" src="Assets/in-vision-soft-floral-edge-512.webp" srcset="Assets/in-vision-soft-floral-edge-512.webp 512w, Assets/in-vision-soft-floral-edge-1024.webp 1024w" sizes="(max-width: 760px) 280px, 440px" alt="" aria-hidden="true" width="1024" height="1536" loading="lazy" decoding="async">
     </section>
   </main>
 

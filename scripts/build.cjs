@@ -6,6 +6,8 @@ const output = path.join(root, 'dist');
 const siteExtensions = new Set(['.html', '.css', '.js', '.xml']);
 const pages = fs.readdirSync(root).filter(name => siteExtensions.has(path.extname(name)) || name === 'robots.txt');
 const assets = new Set();
+assets.add('Assets/fonts/OFL-DM-Sans.txt');
+assets.add('Assets/fonts/OFL-Playfair-Display.txt');
 
 if (path.dirname(output) !== root || path.basename(output) !== 'dist') {
   throw new Error('Build output must be the project dist directory');
